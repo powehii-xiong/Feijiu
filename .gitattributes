@@ -1,0 +1,5 @@
+catalog.json -text
+*.sig -text
+*.zip -text
+*.fjpet -text
+*.fjpack -text
