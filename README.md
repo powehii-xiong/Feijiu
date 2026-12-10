@@ -10,13 +10,13 @@
 
 | 门派 | 安装包 |
 | --- | --- |
-| 万花 | [下载](wanhua.zip) |
-| 藏剑 | [下载](cangjian.zip) |
-| 药宗 | [下载](yaozong.zip) |
-| 七秀 | [下载](qixiu.zip) |
-| 少林 | [下载](shaolin.zip) |
-| 天策 | [下载](tiance.zip) |
-| 唐门 | [下载](tangmen.zip) |
-| 明教 | [下载](mingjiao.zip) |
-| 纯阳 | [下载](chunyang.zip) |
-| 刀宗 | [下载](daozong.zip) |
+| 万花肥啾 | [下载](wanhua.zip) |
+| 藏剑肥啾 | [下载](cangjian.zip) |
+| 药宗肥啾 | [下载](yaozong.zip) |
+| 七秀肥啾 | [下载](qixiu.zip) |
+| 少林肥啾 | [下载](shaolin.zip) |
+| 天策肥啾 | [下载](tiance.zip) |
+| 唐门肥啾 | [下载](tangmen.zip) |
+| 明教肥啾 | [下载](mingjiao.zip) |
+| 纯阳肥啾 | [下载](chunyang.zip) |
+| 刀宗肥啾 | [下载](daozong.zip) |
