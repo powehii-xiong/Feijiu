@@ -8,15 +8,15 @@
 
 开发者：小红书@无糖乌龙瓜
 
-## 门派下载
-
-- [万花肥啾](wanhua.zip)
-- [藏剑肥啾](cangjian.zip)
-- [药宗肥啾](yaozong.zip)
-- [七秀肥啾](qixiu.zip)
-- [少林肥啾](shaolin.zip)
-- [天策肥啾](tiance.zip)
-- [唐门肥啾](tangmen.zip)
-- [明教肥啾](mingjiao.zip)
-- [纯阳肥啾](chunyang.zip)
-- [刀宗肥啾](daozong.zip)
+| 门派 | 安装包 |
+| --- | --- |
+| 万花 | [下载](wanhua.zip) |
+| 藏剑 | [下载](cangjian.zip) |
+| 药宗 | [下载](yaozong.zip) |
+| 七秀 | [下载](qixiu.zip) |
+| 少林 | [下载](shaolin.zip) |
+| 天策 | [下载](tiance.zip) |
+| 唐门 | [下载](tangmen.zip) |
+| 明教 | [下载](mingjiao.zip) |
+| 纯阳 | [下载](chunyang.zip) |
+| 刀宗 | [下载](daozong.zip) |
