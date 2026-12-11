@@ -102,14 +102,24 @@
       "preview": "iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAD50lEQVR4nM2We0hTURzHf6vheq1smT3mnOWq6creRAVRJoKFUdEfUVRU9E9gUBQREgghEVl/FEQPelH9VxCZCfb8K3unhJY1pZySLJnZKpssbvxOnuu5577O3Qz6wHZ2nvdzv/feswtt4Z8S/K+0hX9Kj162/1eCg/ArGOoCn2c0ERzIxavLlklJiS2d67ah3ECmV52ElCzG8y/SS1iMTe1X3EZKlEtEsDrJtJC/Bn3QS4iJodwQe//6GenDFGNFZIrKHtoGROzG3UbF4jMDk0hpJLi3/LrcWeK/Lbc3vvkEKSuvwPL5GQnJqSbxcqwgL0l5Wv8R/L6J0Hp5jdyWO8MrCyaSnqkYHpDF4XDoLhaLxeB5fQt43Omk3lu1CXqWXIS8aWmk7nOPEJbTHGgmR6l5VEfKwqWzSNnR+R1C7WFZDPG6x5AyzWmHzm8xaOvoJg8amGA4gAryYjWcEIVNi/LkVRPkTMmGPP84lSALL2tqTuW6o71y24LZWapxWmnxcggVJEi/GZPBijbha45P39YNBeT309cfFX0oqpWWnhxFS5Leh5aelMDKU1LRIuXBUZYX9Xr+3uws3dE4vP3QrJJjeVz7AipK11kTQynoY6w3V26f5+5Ujc3N8WmKopyIFGKHJKhwvIYMuzLBirgDGt8GDeelpqYq6mvzs1QBJZTYUOdIOD3hC2SM17+n2jrCsOW9es9rqNppw/uVTUcLIbEJ2fmSy78OIu+uy22Vq4p1xWafPa+o83M/Nz+wJfTaw+NMz5YXjkdDUPfkFhTfqoSUUcNUnxnHykg/C87FNaxgE0mLrcejIVLanR5S1pZL4J2+ELpa6iGwu0fVT08MiYabhROzLIY07CsBlvuvjsPyOXvkeuDoSYUUFWIxkzPsnLf+qtT+/IJmX+WqYlJOntb/L9DS1L+f4aU2w0jOUOzchQdS/uKZEAxFSX3XwcNy349IKylvrihUzFl9p4aUw12ZctuJQwfIXDqHMnHhdnh2SfvptCTGQiX5g1EhlEF8HicpI19jsGbzdsVYOr6p9oz4PoZSswJ+cKUq96IgJ8mmSIWoDAuKbSy9onc4eH9vv9jbBU3LiCAjiTJ4cP5EROV4MaF9TA+fxyl/ECMpM6YWHJEsi+GZJkOkb74VcSGxZJLg518r3wRJi/E3esRCcnpj9U5S+B7bsS3f1traIrRoREPCKGWR1EwvpUhKLoFLza+zb8N83bRMxTC1uoZ3ZFF24UgCDwOV5+dqSQm/j+lttomAYniyeNJG44TfYFEuM3My+a21sxuJsIhIWRKjcgAAVNDlTDEcjxI8IlKWxXioqB6iElr8AWEWy/HDWmB3AAAAAElFTkSuQmCC"
     },
     {
+      "id": "Wudu",
+      "name": "五毒肥啾",
+      "version": "1.0",
+      "kind": "pet",
+      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/wudu.fjpet",
+      "size": 311993,
+      "sha256": "31647d4260890c42c71da6a417ec41e26a0b2bdddd23a27c294cba936ad9e787",
+      "preview": "iVBORw0KGgoAAAANSUhEUgAAADoAAAA6CAYAAADhu0ooAAADZklEQVR4nO2YT0gUURjA3wxbl6BamYoN9CQbBZUkiWkFUbDkBsEmSil0qI0uHdIoFQrq4EqQHTxkmjettiTqYH8OFlSaGCtFUBR62aBF3NySuuRhY7/dD5zHPt97szOy8OYH8u289+btOL/9vvdmNFIkVGypTmfih68Tmsg4hDce0YkieEiRwTKL7T3tI3B8LhKUmlcniuCxe8Lo9TFTDvFovFhrMneleRBi6HK5LSaVM6qtlDkekYHWvO3G2k0QkwuzxEq1RVyjLG5femarSZpbj68KGUXcddRq1eWZPHhmJ8TRvo+W+mlok1iNrw02Q3RzlAG3cnWdGgKTXqOEiIDmysp8EOPxhJTJhy97IR7a0QDx/tuevONcoytl1C5Syfm87S29JyCuXqW566jUhmF65kc680cEyeQm5qeVflEyOY95L4NOFEGjG/4tpsFi99m7pnbZHJVdN0VzFGkbaHJz1NLOaG4+booj7x9A/PJ9CmJf2/O857FM3hzqMJ1/IdRl6vf7K4gT6ER1o/UdByAOd74yGUW2lu6CeL6pE+JUbBTibNL8lHE4kF33aPD84O4GR00qZ1SjGx7dGYGqe+RkHRwv/lmQmjBQ1QjxxWRU6rxkwlxl790YzztOz22IvBvWQwxH6tz3ukvRaJOVNdvg2PBl183E/F+yHL6SNUQEnEd0PBpGs2iSRtSsTlStukbOJMIzwDOF/fh8Kprz9HWwSM39gtjf/hR+kSyz6hpl5QrrDo+9iUGs3Ve5bL/v6H5L8x9vrYEY7X5HCjGrE0XQWNVWluEnr/O21+dMYj8ei4LGWUax6qJRVjVWL0cNiyYRzFGsvrz1VxS8rsaWPSazaIxnFlHPaKHw1klWVbYLlsn+XBV2jSY56xsNbVJ0Tyv6/fR1sAx6qdxFXKNGgVWYRtYw6/vp6ssymcoZx3b1jH6a/AZxe5XflpwVRXZe1jhWzoZV2xlp+AH3vIFje22Z2KlfgOweOKyaUY9TJuwyybue8up1EKcnfkNkvUNSxqhGN9DPpwh9R53OQdH3v7HxzxB/zmT/lbDq74w0VgfLLOK0SdocDZoMnQ66b+qXwr0baHZz6UZTO+6g6Dsva5pnrlCTiJujLLMIbdhXapBCQFM8ZE0irlFZaOOyWDUliu7k5MXEf6oFbvXP8E+YAAAAAElFTkSuQmCC"
+    },
+    {
       "id": "desktop-runtime",
       "name": "桌宠更新",
       "description": "",
       "version": "1.0",
       "kind": "runtime",
       "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/runtime.zip",
-      "size": 5609209,
-      "sha256": "11d9e1bc7f95c09ec6c971b3e163794358809d1eb173128a8e87ebcefed04346"
+      "size": 5906816,
+      "sha256": "a80ca8d4855c1a39ccbdc7e6428a38fca97d86f277cbfd92536712c682c65ac6"
     },
     {
       "id": "fries",

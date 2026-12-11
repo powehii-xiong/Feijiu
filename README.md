@@ -20,3 +20,4 @@
 | 明教肥啾 | [下载](mingjiao.zip) |
 | 纯阳肥啾 | [下载](chunyang.zip) |
 | 刀宗肥啾 | [下载](daozong.zip) |
+| 五毒肥啾 | [下载](wudu.zip) |
