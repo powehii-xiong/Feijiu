@@ -140,6 +140,16 @@
       "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/wudu-runtime-1.1.zip",
       "size": 326710,
       "sha256": "525cea9e1be27327d4b66c0e37346a974068430e8bfc016ab7e5a73deb9523ea"
+    },
+    {
+      "id": "feijiu-manager",
+      "name": "肥啾管家",
+      "description": "修复门派更新提示，五毒化蝶只提示五毒。",
+      "version": "1.0.2",
+      "kind": "manager",
+      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.0.2.exe",
+      "size": 6027264,
+      "sha256": "67e66284eb84fda45e1222b950643a1a1e8643a7ed51be1fc9c190ff98a12d6b"
     }
   ]
 }
