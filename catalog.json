@@ -114,11 +114,11 @@
     {
       "id": "Changge",
       "name": "长歌肥啾",
-      "version": "1.0",
+      "version": "1.1",
       "kind": "pet",
       "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/changge.fjpet",
-      "size": 350765,
-      "sha256": "84b841df293cf5968a67634c858b8400505b3353e38340bea150fe5d1371be5d",
+      "size": 350755,
+      "sha256": "fcf20e42934a0c95ec0c1e7b1b55625a30d92f3bc847f68998718cb836371c60",
       "preview": "iVBORw0KGgoAAAANSUhEUgAAAB0AAAAdCAYAAABWk2cPAAACOElEQVR4nGNgIBL8v3j6/4+Va/4zUAEwEaMIZtnfT9/gbEoAI7EKv85e9P/zpy9gtoCMGMMbSx0wW0ZOg5Gqlj55dAPuK2lpeaxqnj59CGeT4wAMC////U4SRnYkPoA1TkGacfkMFzh6/ybDg18/UEIHF2Ck1EKQZSBgraiOEuT4ghrDpyDXwgxCBmv278OwDIRBliFbSAxgQRdQYOMAJxpkiz9/+MJw4ucbBp7zZxl4BXgwfEYqYKQ0LnEBfEGMNSHdun2VQU1Jk4GBiQOnoTB5kFoQJit4nyD5Uk1VG0IrKDLcuncdt8UE5HEBRmKC9uWSyQziKuIML++8ZBCPyWUgBN7+gJRct549ZLBSNcEIYkZ8Fqb5BWGIzdq0Ds4uD4tmSDO0Z5CUl2HgivLCsBSXxTgtBVmIbMGHBUsYGtetZ/jKAMn7ghycDJ2rljJgA8iW4vQxKUVegbcXnJ3q7fn/TsvE/18Xr0VR8+brawzct3MZvKRiJDmb7DvKwOBkjVcJuk9B4PDDKwz3Hz9nKHKPYiSqPoWBD3PWMtzYd4CBYfsJvOqEOSAFCC5AkqUCKcEMiopaDAyeFgzkAEVZSQZQMJNkKQiwJwcyUAqYGGgE8AUxRoFPTXD44RUUPjwhgQpl5CYHNUGAugV9gxfdYpgv4ZbS0rdPnz5EsRAEUIqmG1dP/VfX0KWahTdvXGbQ0DYj3EIEWUxqKxAbBpmDyw6srkDXQMj3IB+hA3w+JKpxjM/VhCzABgD4TsIGBKO3+AAAAABJRU5ErkJggg=="
     },
     {
@@ -160,6 +160,17 @@
       "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.1.0.exe",
       "size": 5835776,
       "sha256": "f20f35cc7eedcf9dc2829dfde1584ed1d090e43c0c4696a38a0d2481ce36d3aa"
+    },
+    {
+      "id": "changge-runtime",
+      "name": "长歌桌宠更新",
+      "description": "修复猜影子时肥啾被拉长和靠近屏幕右侧时分身越界的问题。",
+      "kind": "runtime",
+      "targetPetId": "Changge",
+      "version": "1.1",
+      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/changge-runtime-1.1.zip",
+      "size": 350029,
+      "sha256": "993c43f8bca2b9b55cbd4b5d3c29e476e969b3bbedcc3e0b4dbb2039da11c165"
     }
   ]
 }
