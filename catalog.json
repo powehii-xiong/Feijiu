@@ -104,11 +104,11 @@
     {
       "id": "Wudu",
       "name": "五毒肥啾",
-      "version": "1.0",
+      "version": "1.1",
       "kind": "pet",
       "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/wudu.fjpet",
-      "size": 311993,
-      "sha256": "31647d4260890c42c71da6a417ec41e26a0b2bdddd23a27c294cba936ad9e787",
+      "size": 326760,
+      "sha256": "9912ed81cb9420451d674cb5c278ec8d37eec46283c56b9b38fc6e9a7bec8bfc",
       "preview": "iVBORw0KGgoAAAANSUhEUgAAADoAAAA6CAYAAADhu0ooAAADZklEQVR4nO2YT0gUURjA3wxbl6BamYoN9CQbBZUkiWkFUbDkBsEmSil0qI0uHdIoFQrq4EqQHTxkmjettiTqYH8OFlSaGCtFUBR62aBF3NySuuRhY7/dD5zHPt97szOy8OYH8u289+btOL/9vvdmNFIkVGypTmfih68Tmsg4hDce0YkieEiRwTKL7T3tI3B8LhKUmlcniuCxe8Lo9TFTDvFovFhrMneleRBi6HK5LSaVM6qtlDkekYHWvO3G2k0QkwuzxEq1RVyjLG5femarSZpbj68KGUXcddRq1eWZPHhmJ8TRvo+W+mlok1iNrw02Q3RzlAG3cnWdGgKTXqOEiIDmysp8EOPxhJTJhy97IR7a0QDx/tuevONcoytl1C5Syfm87S29JyCuXqW566jUhmF65kc680cEyeQm5qeVflEyOY95L4NOFEGjG/4tpsFi99m7pnbZHJVdN0VzFGkbaHJz1NLOaG4+booj7x9A/PJ9CmJf2/O857FM3hzqMJ1/IdRl6vf7K4gT6ER1o/UdByAOd74yGUW2lu6CeL6pE+JUbBTibNL8lHE4kF33aPD84O4GR00qZ1SjGx7dGYGqe+RkHRwv/lmQmjBQ1QjxxWRU6rxkwlxl790YzztOz22IvBvWQwxH6tz3ukvRaJOVNdvg2PBl183E/F+yHL6SNUQEnEd0PBpGs2iSRtSsTlStukbOJMIzwDOF/fh8Kprz9HWwSM39gtjf/hR+kSyz6hpl5QrrDo+9iUGs3Ve5bL/v6H5L8x9vrYEY7X5HCjGrE0XQWNVWluEnr/O21+dMYj8ei4LGWUax6qJRVjVWL0cNiyYRzFGsvrz1VxS8rsaWPSazaIxnFlHPaKHw1klWVbYLlsn+XBV2jSY56xsNbVJ0Tyv6/fR1sAx6qdxFXKNGgVWYRtYw6/vp6ssymcoZx3b1jH6a/AZxe5XflpwVRXZe1jhWzoZV2xlp+AH3vIFje22Z2KlfgOweOKyaUY9TJuwyybue8up1EKcnfkNkvUNSxqhGN9DPpwh9R53OQdH3v7HxzxB/zmT/lbDq74w0VgfLLOK0SdocDZoMnQ66b+qXwr0baHZz6UZTO+6g6Dsva5pnrlCTiJujLLMIbdhXapBCQFM8ZE0irlFZaOOyWDUliu7k5MXEf6oFbvXP8E+YAAAAAElFTkSuQmCC"
     },
     {
@@ -129,6 +129,17 @@
       "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/fries补丁.fjpack",
       "size": 24719,
       "sha256": "90ec65ebc4ecbdb734adaa4b569fe355d7a16fb29c96e055b3d77930fad1f308"
+    },
+    {
+      "id": "wudu-runtime",
+      "name": "五毒桌宠更新",
+      "description": "新增五毒专属移动方式「化蝶」",
+      "kind": "runtime",
+      "targetPetId": "Wudu",
+      "version": "1.1",
+      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/wudu-runtime-1.1.zip",
+      "size": 326710,
+      "sha256": "525cea9e1be27327d4b66c0e37346a974068430e8bfc016ab7e5a73deb9523ea"
     }
   ]
 }
