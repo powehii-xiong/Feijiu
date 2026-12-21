@@ -144,12 +144,12 @@
     {
       "id": "feijiu-manager",
       "name": "肥啾管家",
-      "description": "修复门派更新提示，五毒化蝶只提示五毒。",
-      "version": "1.0.2",
+      "description": "新增冬季雪景界面，启动时检查管家更新，优化更新顺序和安装包清理。",
+      "version": "1.1.0",
       "kind": "manager",
-      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.0.2.exe",
-      "size": 6027264,
-      "sha256": "67e66284eb84fda45e1222b950643a1a1e8643a7ed51be1fc9c190ff98a12d6b"
+      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.1.0.exe",
+      "size": 5835776,
+      "sha256": "f20f35cc7eedcf9dc2829dfde1584ed1d090e43c0c4696a38a0d2481ce36d3aa"
     }
   ]
 }
