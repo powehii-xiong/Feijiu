@@ -154,12 +154,12 @@
     {
       "id": "feijiu-manager",
       "name": "肥啾管家",
-      "description": "新增冬季雪景界面，启动时检查管家更新，优化更新顺序和安装包清理。",
-      "version": "1.1.0",
+      "description": "优化使用体验。",
+      "version": "1.1.1",
       "kind": "manager",
-      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.1.0.exe",
+      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.1.1.exe",
       "size": 5835776,
-      "sha256": "f20f35cc7eedcf9dc2829dfde1584ed1d090e43c0c4696a38a0d2481ce36d3aa"
+      "sha256": "0e312ca790f46745662fcf7795a31a82e95699dda2927301f3e962cda9ae33f6"
     },
     {
       "id": "changge-runtime",
