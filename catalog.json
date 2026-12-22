@@ -155,11 +155,11 @@
       "id": "feijiu-manager",
       "name": "肥啾管家",
       "description": "优化使用体验。",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "kind": "manager",
-      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.1.2.exe",
-      "size": 5835776,
-      "sha256": "cbd4f67a2915a1ebd8fb44d9d0a0272eadbbab1d68b1718ebd7dfcdf57e8e310"
+      "url": "https://raw.githubusercontent.com/powehii-xiong/Feijiu/main/feijiu-manager-1.1.3.exe",
+      "size": 5880320,
+      "sha256": "f9df6622e8c11f4d933b2cb0787d9b90f8ec8b60f00448881f191fb078d0fbab"
     },
     {
       "id": "changge-runtime",
